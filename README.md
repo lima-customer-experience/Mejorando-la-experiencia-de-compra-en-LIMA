@@ -65,3 +65,21 @@ Durante el desarrollo del proyecto, se registraron los cambios mediante distinto
 - Evidencia del uso de Git.
 - Reflexión sobre feedback incluida.
 - Repositorio público.
+
+## Post-Mortem del proyecto
+
+¿Qué no funcionaba?
+-El proceso de compra era manual.
+-La información de los productos era insuficiente.
+-El tiempo de respuesta variaba según mi disponibilidad.
+
+¿Qué aprendí?
+-La experiencia del cliente comienza mucho antes del momento del pago.
+-Reducir pasos innecesarios aumenta las posibilidades de concretar una venta.
+-La comunicación clara y accesible mejora la percepción de la marca.
+
+¿Qué implementé?
+-Una tienda online organizada por categorías.
+-Información detallada de los productos.
+-Un proceso de compra autónomo y disponible las 24 horas.
+-Métricas para evaluar el desempeño del nuevo canal de venta.
