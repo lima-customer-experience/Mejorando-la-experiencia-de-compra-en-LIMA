@@ -52,34 +52,31 @@ Gracias a ese feedback, pude centrarme en las verdaderas necesidades del usuario
 
 ---
 
-## Uso del control de versiones
-
-Durante el desarrollo del proyecto, se registraron los cambios mediante distintos commits en GitHub, permitiendo documentar la evolución del trabajo.
-
----
-
-## Checklist
-
-- Entrada de blog publicada.
-- Documentación estructurada.
-- Evidencia del uso de Git.
-- Reflexión sobre feedback incluida.
-- Repositorio público.
 
 ## Post-Mortem del proyecto
 
 ¿Qué no funcionaba?
--El proceso de compra era manual.
--La información de los productos era insuficiente.
--El tiempo de respuesta variaba según mi disponibilidad.
+- El proceso de compra era manual.
+- La información de los productos era insuficiente.
+- El tiempo de respuesta variaba según mi disponibilidad.
 
 ¿Qué aprendí?
--La experiencia del cliente comienza mucho antes del momento del pago.
--Reducir pasos innecesarios aumenta las posibilidades de concretar una venta.
--La comunicación clara y accesible mejora la percepción de la marca.
+- La experiencia del cliente comienza mucho antes del momento del pago.
+- Reducir pasos innecesarios aumenta las posibilidades de concretar una venta.
+- La comunicación clara y accesible mejora la percepción de la marca.
 
 ¿Qué implementé?
--Una tienda online organizada por categorías.
--Información detallada de los productos.
--Un proceso de compra autónomo y disponible las 24 horas.
--Métricas para evaluar el desempeño del nuevo canal de venta.
+- Una tienda online organizada por categorías.
+- Información detallada de los productos.
+- Un proceso de compra autónomo y disponible las 24 horas.
+- Métricas para evaluar el desempeño del nuevo canal de venta.
+
+| KPI                            | Objetivo                                                                |
+| ------------------------------ | ----------------------------------------------------------------------- |
+| Tasa de conversión             | Medir cuántos visitantes realizan una compra.                           |
+| Tiempo promedio de compra      | Medir si el proceso es más rápido que por Instagram.                    |
+| Cantidad de ventas online      | Evaluar la adopción de la tienda online.                                |
+| Tasa de abandono del carrito   | Detectar posibles fricciones en el proceso de pago.                     |
+| Satisfacción del cliente       | Conocer la percepción del usuario sobre la nueva experiencia de compra. |
+| Tiempo de respuesta al cliente | Comparar el proceso manual con el automatizado.                         |
+
